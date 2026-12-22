@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Araç Paneli</title>
+    <link rel="stylesheet" href="index.css"> 
+</head>
+<body>
+    <h1>Akıllı Araç Kontrol Paneli</h1>    
+
+    <div class="sistem">
+        <div class="kutu">
+            <div class="ikon">🌧️</div>
+            <h3>Silecek</h3>
+            <p id="silecek-bilgi">Kapalı</p> 
+        </div>
+
+        <div class="kutu">
+            <div class="ikon">💡</div>
+            <h3>Far</h3>
+            <p id="far-bilgi">Gündüz</p>
+        </div>
+
+        <div class="kutu">
+            <div class="ikon">🚗</div>
+            <h3>Mesafe</h3>
+            <p id="mesafe-bilgi">-- cm</p>     
+        </div>
+    </div>
+
+    <hr class="ayirici">
+    <h2>Manuel Kontroller</h2>
+
+    <div class="sistem">
+        <div class="kutu kontrol-kutusu">
+            <h3>Silecek Hızı</h3>
+            <div class="buton-grubu">
+                <button id="btn-sil-kapa" class="mini-btn">Kapalı</button>
+                <button id="btn-sil-yavas" class="mini-btn">Yavaş</button>
+                <button id="btn-sil-orta" class="mini-btn">Orta</button>
+                <button id="btn-sil-hizli" class="mini-btn">Hızlı</button>
+            </div>
+        </div>
+
+        <div class="kutu kontrol-kutusu">
+            <h3>Farlar</h3>
+            <div class="buton-grubu">
+                <button id="btn-far-ac" class="mini-btn">Aç</button>
+                <button id="btn-far-kapa" class="mini-btn">Kapa</button>
+                <button id="btn-far-oto" class="mini-btn">Oto</button>
+            </div>
+        </div>
+        
+        <button id="btn-dortlu" class="dortlu-btn">Dörtlüleri Yak / Söndür</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
